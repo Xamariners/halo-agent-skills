@@ -1,0 +1,36 @@
+{
+  "status": "enabled",
+  "policySettings": {
+    "contentManagementPolicy": null,
+    "processingRulesDefault": "bypass",
+    "processingRules": {
+      "application/msword": "process",
+      "application/vnd.openxmlformats-officedocument.wordprocessingml.document": "process",
+      "application/vnd.ms-excel": "process",
+      "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet": "process",
+      "application/vnd.ms-powerpoint": "process",
+      "application/vnd.openxmlformats-officedocument.presentationml.presentation": "process",
+      "application/pdf": "process",
+      "image/jpeg": "process",
+      "image/png": "process",
+      "image/gif": "process",
+      "image/tiff": "process",
+      "image/bmp": "process",
+      "image/svg+xml": "process",
+      "image/webp": "process",
+      "application/zip": "process",
+      "application/x-7z-compressed": "process",
+      "application/x-rar-compressed": "process",
+      "application/gzip": "process",
+      "application/x-tar": "process",
+      "application/x-msdownload": "block",
+      "application/octet-stream": "block",
+      "text/plain": "bypass",
+      "text/html": "bypass",
+      "text/css": "bypass",
+      "text/javascript": "bypass",
+      "application/json": "bypass",
+      "application/xml": "bypass"
+    }
+  }
+}

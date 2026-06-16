@@ -1,0 +1,24 @@
+# Credentials — loaded by the skill wrappers at startup
+.env
+
+# Claude Code per-user settings (permissions + optional env block — may contain creds)
+settings.local.json
+
+# Local IDE
+.vs/
+
+# .NET build output
+bin/
+obj/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>ApplyPolicy</RootNamespace>
+    <AssemblyName>ApplyPolicy</AssemblyName>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Sibling .cs files (CreateStorageMonitors.cs) belong to a different
+         project; exclude them so the SDK's implicit *.cs glob doesn't pick
+         them up and produce two top-level Main methods. -->
+    <Compile Remove="CreateStorageMonitors.cs" />
+  </ItemGroup>
+</Project>

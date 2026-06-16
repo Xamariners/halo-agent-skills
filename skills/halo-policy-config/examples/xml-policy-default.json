@@ -1,0 +1,13 @@
+{
+  "status": "enabled",
+  "policySettings": {
+    "enableWarningHandling": false,
+    "blockedTags": [
+      "/XInclude:include",
+      "/XSL/Transform:stylesheet"
+    ],
+    "allowedEncodings": ["utf-8", "utf-16", "iso-8859-1"],
+    "allowEmptyEncoding": true,
+    "allowDoctypeInCData": false
+  }
+}

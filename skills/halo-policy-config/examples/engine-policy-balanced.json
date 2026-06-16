@@ -1,0 +1,79 @@
+{
+  "status": "enabled",
+  "policySettings": {
+    "contentManagementFlags": {
+      "pdfContentManagement": {
+        "acroform": "sanitise",
+        "actionsAll": "sanitise",
+        "embeddedFiles": "sanitise",
+        "embeddedImages": "sanitise",
+        "externalHyperlinks": "sanitise",
+        "internalHyperlinks": "allow",
+        "javascript": "disallow",
+        "metadata": "sanitise",
+        "digitalSignatures": "allow",
+        "valueOutsideReasonableLimits": "sanitise",
+        "retainExportedStreams": "sanitise"
+      },
+      "wordContentManagement": {
+        "dynamicDataExchange": "disallow",
+        "embeddedFiles": "sanitise",
+        "embeddedImages": "allow",
+        "externalHyperlinks": "sanitise",
+        "internalHyperlinks": "allow",
+        "macros": "sanitise",
+        "metadata": "sanitise",
+        "reviewComments": "allow",
+        "hiddenData": "sanitise",
+        "trackedChanges": "allow",
+        "fieldCodeComments": "sanitise",
+        "headersFooters": "allow",
+        "webVideoExtension": "sanitise",
+        "docVariables": "allow"
+      },
+      "excelContentManagement": {
+        "dynamicDataExchange": "disallow",
+        "embeddedFiles": "sanitise",
+        "embeddedImages": "allow",
+        "externalHyperlinks": "sanitise",
+        "internalHyperlinks": "allow",
+        "macros": "sanitise",
+        "metadata": "sanitise",
+        "reviewComments": "allow",
+        "hiddenData": "sanitise",
+        "connections": "sanitise",
+        "trackedChanges": "allow"
+      },
+      "powerPointContentManagement": {
+        "embeddedFiles": "sanitise",
+        "embeddedImages": "allow",
+        "externalHyperlinks": "sanitise",
+        "internalHyperlinks": "allow",
+        "macros": "sanitise",
+        "metadata": "sanitise",
+        "reviewComments": "allow",
+        "hiddenData": "sanitise",
+        "slideNotes": "allow"
+      },
+      "archiveConfig": {
+        "bmp": "sanitise", "doc": "sanitise", "docx": "sanitise", "emf": "sanitise",
+        "gif": "sanitise", "jpg": "sanitise", "wav": "allow",   "elf": "disallow",
+        "pe":  "disallow", "mp4": "allow",   "mpg": "allow",   "pdf": "sanitise",
+        "png": "sanitise", "ppt": "sanitise", "pptx": "sanitise","tif": "sanitise",
+        "wmf": "sanitise", "xls": "sanitise", "xlsx": "sanitise","mp3": "allow",
+        "coff": "disallow","macho": "disallow","svg": "sanitise","webp": "sanitise",
+        "unknown": "disallow"
+      },
+      "svgConfig": {
+        "foreignObjects": "disallow",
+        "hyperlinks": "sanitise",
+        "scripts": "disallow"
+      },
+      "webpConfig": { "metadata": "sanitise" },
+      "tiffConfig": {
+        "geoTiff": "sanitise",
+        "nonstandardSections": "sanitise"
+      }
+    }
+  }
+}
