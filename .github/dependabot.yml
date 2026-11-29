@@ -1,0 +1,57 @@
+version: 2
+
+# Dependency upgrades (Ben 29 Nov: Dependabot on every commercial repo). One weekly PR per
+# ecosystem for all minor and patch updates; majors arrive one PR each so API changes are judged
+# on their own. Security updates ship immediately as individual PRs. Green minor/patch PRs are
+# merged by the dependency steward; red ones become one fix card per repo.
+
+updates:
+  - package-ecosystem: nuget
+    directories:
+      - "/skills/halo-policy-config/scripts"
+      - "/skills/halo-protect/scripts"
+      - "/skills/halo-workflow-integration/templates/csharp"
+    schedule:
+      interval: weekly
+      day: monday
+      time: "06:00"
+      timezone: "Asia/Singapore"
+    open-pull-requests-limit: 5
+    labels: [dependencies, dotnet]
+    groups:
+      minor-and-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+
+  - package-ecosystem: npm
+    directories:
+      - "/skills/halo-policy-config/scripts"
+      - "/skills/halo-protect/scripts"
+      - "/skills/halo-workflow-integration/templates/javascript"
+    schedule:
+      interval: weekly
+      day: monday
+      time: "06:00"
+      timezone: "Asia/Singapore"
+    open-pull-requests-limit: 5
+    labels: [dependencies, javascript]
+    groups:
+      minor-and-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+
+  - package-ecosystem: pip
+    directories:
+      - "/skills/halo-policy-config/scripts"
+      - "/skills/halo-protect/scripts"
+    schedule:
+      interval: weekly
+      day: monday
+      time: "06:00"
+      timezone: "Asia/Singapore"
+    open-pull-requests-limit: 5
+    labels: [dependencies, python]
+    groups:
+      minor-and-patch:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
